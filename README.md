@@ -78,3 +78,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-swift-app-toolchain) | [README](https://github.com/simoouahbiGHALINOA/eco-swift-app-toolchain#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-swift-app-toolchain/blob/main/LICENSE)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🤖 Swift App Toolchain
+
+**About 🧠:** Swift App Toolchain is an ECO-SYS project concept for ⚙️ Languages and application stacks, documented in a dedicated repository.
+
+💻 **Website:** [https://simoouahbighalinoa.github.io/eco-swift-app-toolchain/](https://simoouahbighalinoa.github.io/eco-swift-app-toolchain/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🥭
+
+🦦 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
