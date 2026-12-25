@@ -1,5 +1,5 @@
 {
-  "name": "eco-swift-app-toolchain",
+  "name": "@eco/swift-app-toolchain",
   "version": "1.0.0",
   "private": true,
   "type": "module",
